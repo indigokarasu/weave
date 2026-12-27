@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+node_modules/
+*.egg-info/
+.env
+.env.local
+*.bak
+*.bak.*
+decisions.jsonl
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

@@ -36,7 +36,7 @@ helpers.
 | `references/support-file-map.md` | When you need a script not listed here — per-script one-line index of the ~70 repair/audit helpers |
 | `references/.archive/` | Never — retired material kept for history; do not follow pointers into it |
 | `scripts/weave_sqlite.py` | SQLite backend module — import `WeaveDB` from here |
-| `scripts/weave_connector.py` | To read people from another agent or from Chronicle: read-only, JSON out, standard library only |
+| `scripts/weave_connector.py` | To read people from another agent or from Chronicle: read-only, JSON out, standard library only; options and card order in `references/people-connector.md` |
 | `scripts/google_api.py` | Shared Google OAuth + API helpers — import `get_access_token`, `api_get`, `api_post`, `api_patch`, `PEOPLE_API_BASE` from here. All scripts that talk to Google APIs should use this module, not duplicate auth logic. |
 | `scripts/weave_enrich.py` | Shared enrichment extraction, search, and validation. Contains `searxng_search`, `fetch_page`, `extract_from_content`, `validate_field`, `is_auth_walled`, `build_scout_queries`. Used by both `quick_enrich.py` and `overnight_enrichment.py` — do not duplicate this logic in individual scripts. |
 | `scripts/quick_enrich.py` | For a single high-value contact interactively (`--help` for flags); the batch equivalent is `overnight_enrichment.py` |

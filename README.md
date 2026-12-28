@@ -5,7 +5,7 @@
 Private provenance-backed social graph. Maintains queryable records of people, relationships, preferences, and shared experiences for recall, gifting, hosting, introductions, and serendipity. Use for storing or retrieving facts about a person, recording a relationship, or discovering connections between people. Not for sending messages (use Dispatch), calendar management (use Sands), OSINT research (use Scout), or web research without a social graph need (use Sift).
 
 **Skill name:** `ocas-weave`
-**Version:** 4.5.1
+**Version:** 4.6.0
 **Type:** 
 **Layer:** data-science
 **Author:** Indigo Karasu
@@ -39,6 +39,14 @@ python3 scripts/weave_connector.py search '{"query": "pottery teacher"}' --optio
 ```
 
 The other methods are `get`, `changes`, `health` and `describe`. They are the connector interface of [Chronicle](https://github.com/indigokarasu/chronicle-agent-context-and-memory/blob/main/docs/connectors.md), so Chronicle can search Weave together with everything else it knows, from Hermes, Claude Code or any other agent. To connect it, name this file as a connector in Chronicle's settings. Weave works without Chronicle.
+
+A card starts with who someone is to you and how they are related to others. How to reach them comes next, then what else is known, and their links are at the end. Links that a lookup tool only guessed are on a line of their own that says so. To keep someone out, name them in the options:
+
+```bash
+python3 scripts/weave_connector.py search '{"query": "pottery teacher"}' --options '{"skip": ["Pat Testley"], "skip_tags": ["private"]}'
+```
+
+They are then in no answer, not even as someone else's relation. All options: `references/people-connector.md`.
 
 ---
 

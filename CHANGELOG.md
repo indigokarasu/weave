@@ -1,3 +1,19 @@
+## [4.6.0] - 2026-12-28
+
+### Changed
+- `scripts/weave_connector.py`: a person's card now starts with who they are to you, their family and how to reach them. Links come last, and links that a lookup tool only guessed are marked as such.
+- The lookup tools' notes about their own work are no longer on the cards. Facts that only sound like them, such as `project_status`, now are.
+- Search looks only at what a card shows, so it no longer finds people by facts that are out of date. It now finds them by their relations and addresses too.
+
+### Added
+- Cards have emails, phones, addresses, jobs, dates and pets from the address book tables, where a database has them.
+- There are three new options: `skip`, `skip_tags` and `leave_out_facts`. The connector now refuses an option it doesn't know.
+- Birthdays have the month in words, so "whose birthday is in June" finds them.
+- `health` says how many cards have no details and how many people the options leave out. `describe` suggests to Chronicle that these records are cards.
+- `references/people-connector.md` has the order of a card and all options.
+
+Record ids stay the same.
+
 ## [4.5.1] - 2026-12-27
 
 ### Changed
